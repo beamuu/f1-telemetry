@@ -1,0 +1,11 @@
+# Build artifacts
+/target/
+
+# Per-lap telemetry output
+telemetry_laps/
+
+# Logs
+*.log
+
+# OS metadata
+.DS_Store
